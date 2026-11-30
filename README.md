@@ -31,14 +31,14 @@ APK di-host di **GitHub Releases**, bukan di repo (agar tidak kena batas 25 MiB 
 APK (`easvarafy-music.apk`, ~25 MB) **tidak** disimpan di repo. Ia di-host sebagai
 asset di GitHub Release:
 
-- Release saat ini: <https://github.com/LearnCode-ID/easvarafy-web/releases/tag/v1.0.0>
+- Release saat ini: <https://github.com/LearnCode-ID/easvarafy-music/releases/latest>
 - Link unduhan yang dipakai website (selalu menunjuk ke rilis terbaru):
-  `https://github.com/LearnCode-ID/easvarafy-web/releases/latest/download/easvarafy-music.apk`
+  `https://github.com/LearnCode-ID/easvarafy-music/releases/latest/download/easvarafy-music.apk`
 
 ### Rilis versi baru
 
 1. Build APK baru di komputer Anda.
-2. Buat release baru di GitHub (tag `v1.0.1`, `v1.1.0`, dst.) dan lampirkan
+2. Buat release baru di repo `easvarafy-music` di GitHub (tag `v1.0.1`, `v1.1.0`, dst.) dan lampirkan
    `easvarafy-music.apk` sebagai asset.
 3. Selesai — website otomatis menunjuk ke versi terbaru lewat URL
    `releases/latest/download/...`, tanpa perlu mengubah `index.html`.
