@@ -1,0 +1,140 @@
+/* assets/css/privacy.css — gaya khusus halaman Kebijakan Privasi.
+   Dimuat setelah style.css; memakai token warna/font yang sama. */
+
+main { display: block; }
+section[id] { scroll-margin-top: 1.5rem; }
+
+/* --- Kepala halaman --- */
+.pp-head { padding: 2.5rem 0 .75rem; }
+.pp-back {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  margin-bottom: 1.1rem;
+  color: var(--muted);
+  font-size: .95rem;
+  text-decoration: none;
+}
+.pp-back:hover { color: var(--ink); }
+.pp-head h1 { font-size: clamp(2.2rem, 6vw, 3.7rem); }
+.pp-head .lead { margin: 1.1rem 0 1rem; }
+.pp-head .lead strong { color: var(--ink); font-weight: 500; }
+.pp-meta { margin: 0; color: var(--muted); font-size: .92rem; }
+.pp-meta time { color: var(--ink); }
+
+/* --- Ringkasan --- */
+.summary { margin: 2rem 0 0; padding: 1.4rem 1.5rem; }
+.summary h2 {
+  font-size: .95rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .8rem;
+}
+.summary ul { margin: 0; padding-left: 1.15rem; color: #d3d3dc; }
+.summary li { margin: .45rem 0; }
+
+/* --- Daftar isi --- */
+.toc { margin: 1.25rem 0 1rem; padding: 1.4rem 1.5rem; }
+.toc-title {
+  font-size: .95rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .9rem;
+}
+.toc ol {
+  counter-reset: toc;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: .3rem 1.5rem;
+}
+.toc li { counter-increment: toc; }
+.toc a {
+  display: flex;
+  gap: .65rem;
+  align-items: baseline;
+  padding: .32rem 0;
+  color: var(--ink);
+  font-size: .98rem;
+  text-decoration: none;
+}
+.toc a::before {
+  content: counter(toc, decimal-leading-zero);
+  flex: none;
+  font: 700 .78rem/1.5 "Chakra Petch", sans-serif;
+  letter-spacing: .08em;
+  color: var(--muted);
+}
+.toc a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* --- Isi kebijakan --- */
+section.pp { padding: 1.9rem 0; }
+section.pp + section.pp { border-top: 1px solid rgba(255, 255, 255, .09); }
+.pp h2 { font-size: clamp(1.4rem, 3.6vw, 1.85rem); margin-bottom: .9rem; }
+.pp h3 { font-size: 1.08rem; margin: 1.5rem 0 .45rem; }
+.pp p { margin: .7rem 0; color: #cbcbd6; }
+.pp ul, .pp ol { margin: .7rem 0; padding-left: 1.35rem; color: #cbcbd6; }
+.pp li { margin: .42rem 0; }
+.pp li::marker { color: var(--muted); }
+.pp strong { color: var(--ink); font-weight: 500; }
+.pp a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, .45);
+  text-underline-offset: 3px;
+}
+.pp a:hover { text-decoration-color: currentColor; }
+.pp code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .86em;
+  background: var(--glass);
+  border: 1px solid var(--glass-b);
+  border-radius: 8px;
+  padding: .08em .45em;
+  white-space: nowrap;
+}
+
+/* --- Tabel penyedia pihak ketiga --- */
+.table-wrap {
+  overflow-x: auto;
+  margin: 1.1rem 0;
+  border: 1px solid var(--glass-b);
+  border-radius: 20px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+.table-wrap:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .93rem;
+  min-width: 560px;
+}
+th, td {
+  padding: .8rem 1rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(255, 255, 255, .1);
+}
+th {
+  font: 700 .78rem/1.4 "Chakra Petch", sans-serif;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: rgba(255, 255, 255, .04);
+}
+tr:last-child td { border-bottom: none; }
+.mini { font-size: .88rem; color: var(--muted); margin: .35rem 0 0; }
+
+@media (max-width: 640px) {
+  .pp-head { padding-top: 1.5rem; }
+  .toc ol { grid-template-columns: 1fr; }
+  section.pp { padding: 1.5rem 0; }
+  th, td { padding: .65rem .75rem; }
+  table { font-size: .88rem; }
+}

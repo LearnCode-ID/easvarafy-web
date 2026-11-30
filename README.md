@@ -9,9 +9,11 @@ APK di-host di **GitHub Releases**, bukan di repo (agar tidak kena batas 25 MiB 
 ```
 .
 ├── index.html                  # HTML murni (tanpa <style> / <script> inline)
+├── privacy.html                # Kebijakan Privasi (publik, tanpa login → /privacy.html)
 ├── assets/
 │   ├── css/
-│   │   └── style.css           # Semua CSS (sebelumnya inline di <style>)
+│   │   ├── style.css           # Semua CSS (sebelumnya inline di <style>)
+│   │   └── privacy.css         # Gaya khusus halaman Kebijakan Privasi
 │   ├── js/
 │   │   └── main.js             # Semua JS (dimuat dengan defer)
 │   └── img/
