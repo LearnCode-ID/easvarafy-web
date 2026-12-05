@@ -10,6 +10,8 @@ APK di-host di **GitHub Releases**, bukan di repo (agar tidak kena batas 25 MiB 
 .
 ├── index.html                  # HTML murni (tanpa <style> / <script> inline)
 ├── privacy.html                # Kebijakan Privasi (publik, tanpa login → /privacy.html)
+├── robots.txt                  # Mengizinkan crawler dan menunjuk ke sitemap
+├── sitemap.xml                 # Daftar URL publik untuk mesin pencari
 ├── assets/
 │   ├── css/
 │   │   ├── style.css           # Semua CSS (sebelumnya inline di <style>)
@@ -42,6 +44,14 @@ asset di GitHub Release:
    `easvarafy-music.apk` sebagai asset.
 3. Selesai — website otomatis menunjuk ke versi terbaru lewat URL
    `releases/latest/download/...`, tanpa perlu mengubah `index.html`.
+
+## SEO
+
+`robots.txt` mengizinkan semua crawler dan menunjuk ke `sitemap.xml`. Sitemap
+berisi halaman publik pada domain `https://easvarafy.learncode.web.id`. Jika
+domain berubah atau halaman publik ditambahkan, perbarui URL di kedua file
+tersebut dan kirim sitemap ke Google Search Console. Mengizinkan crawler tidak
+menjamin halaman akan diindeks atau mendapat peringkat tertentu.
 
 ## Deploy ke Cloudflare Pages
 
