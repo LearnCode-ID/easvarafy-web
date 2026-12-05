@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://easvarafy.learncode.web.id/sitemap.xml
